@@ -1,0 +1,24 @@
+[00:00:04] Alex (Rep): Hi Jamie and Dana, thanks for joining. Last week you mentioned fuel costs, so I would like to start there.
+[00:00:30] Jamie (Customer): Yes. Our fuel spend is up 12 percent year over year, and a big part of it is empty miles. Our planners build routes in a legacy tool that cannot re-plan during the day.
+[00:02:10] Alex (Rep): How many vehicles are we talking about?
+[00:02:25] Jamie (Customer): About 85 trucks across three depots. Dana, our CFO, joined because she approves the spend.
+[00:03:05] Dana (Customer): Correct. We have already approved $65,000 for this project in this year's budget, so budget is not a question mark.
+[00:05:40] Alex (Rep): What would success look like in a year?
+[00:06:00] Jamie (Customer): A 10 percent cut in kilometres driven and no more missed delivery windows. Each missed window costs us a penalty fee, and it adds up to a serious problem.
+[00:08:30] Alex (Rep): Who makes the final decision?
+[00:08:45] Dana (Customer): Jamie owns the decision and I sign the contract. We have already aligned internally, so there is no committee.
+[00:10:15] Alex (Rep): Are you looking at other vendors?
+[00:10:30] Jamie (Customer): No. We looked at the market last year and we only want to move forward with you.
+[00:13:00] Alex (Rep): What is your timeline?
+[00:13:20] Jamie (Customer): We want to sign by April 30 and go live in June, before the summer peak.
+[00:16:10] Jamie (Customer): Can our data be hosted in the US? Our own customers require that.
+[00:16:40] Alex (Rep): I will check the documentation and confirm in my follow-up.
+[00:19:20] Dana (Customer): How much does the Pro plan cost per vehicle?
+[00:19:45] Alex (Rep): I will include the list prices in the follow-up.
+[00:21:05] Jamie (Customer): Can we export the reports to CSV for our finance team?
+[00:23:30] Dana (Customer): Is there any room on price if we sign an annual contract?
+[00:23:50] Alex (Rep): For an annual contract I can offer 8 percent off the list price.
+[00:24:30] Dana (Customer): That works for us.
+[00:26:40] Alex (Rep): I will send the proposal on Monday and set up a contract review with your legal team next week.
+[00:27:30] Jamie (Customer): Perfect. Please also include the implementation timeline.
+[00:29:40] Alex (Rep): Thanks both, talk soon.

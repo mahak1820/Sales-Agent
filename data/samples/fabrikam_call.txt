@@ -1,0 +1,24 @@
+[00:00:06] Alex (Rep): Hi Morgan, thanks for taking the call. What prompted you to look at route optimization?
+[00:00:25] Morgan (Customer): Honestly, I am just exploring. Our delivery partners handle most of the routing today, and my director asked me to look at what is out there.
+[00:03:10] Alex (Rep): Is there a specific problem you are trying to solve?
+[00:03:30] Morgan (Customer): Not really a big problem. Deliveries are sometimes late in the holiday season, but it is manageable.
+[00:06:15] Alex (Rep): Is there a budget set aside for this?
+[00:06:30] Morgan (Customer): No, we do not have a budget for this. Maybe next fiscal year if the director agrees.
+[00:08:00] Alex (Rep): Who would make the final decision?
+[00:08:20] Morgan (Customer): My director, Chris. I would have to convince him first, and then procurement and IT would need to review it.
+[00:11:40] Alex (Rep): Do you have a timeline in mind?
+[00:11:55] Morgan (Customer): Sometime next year, I do not have a date.
+[00:14:30] Morgan (Customer): We already ran a small pilot with FleetLogic last quarter. They connect to our Oracle NetSuite system out of the box.
+[00:15:10] Alex (Rep): What did you think of the pilot?
+[00:15:30] Morgan (Customer): It was fine. Their price was lower than I expected.
+[00:17:45] Sam (Customer): Does your platform integrate with Oracle NetSuite?
+[00:18:05] Alex (Rep): We will definitely have a NetSuite connector by next quarter, I guarantee it.
+[00:20:30] Sam (Customer): Can the platform be deployed on-premise? Our security policy requires it.
+[00:20:55] Alex (Rep): Let me check with our product team on that.
+[00:22:10] Morgan (Customer): Do you offer a free trial?
+[00:22:30] Alex (Rep): I think we can set something up.
+[00:24:00] Morgan (Customer): What would the price be per vehicle?
+[00:24:20] Alex (Rep): List price starts at 40 dollars per vehicle per month, but I could do 12 percent off to get this moving.
+[00:26:30] Morgan (Customer): Hmm, okay. Let me discuss it with Chris.
+[00:27:40] Alex (Rep): I will send you an overview and we can book a demo for your team in January.
+[00:28:30] Morgan (Customer): Sure, send it over.

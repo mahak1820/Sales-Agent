@@ -1,0 +1,117 @@
+{
+  "accounts": [
+    {
+      "id": "ACC-1001",
+      "name": "Northwind Logistics",
+      "industry": "Logistics",
+      "region": "EU",
+      "owner": "Alex Morgan"
+    },
+    {
+      "id": "ACC-1002",
+      "name": "Contoso Freight",
+      "industry": "Freight",
+      "region": "US",
+      "owner": "Alex Morgan"
+    },
+    {
+      "id": "ACC-1003",
+      "name": "Fabrikam Retail",
+      "industry": "Retail",
+      "region": "US",
+      "owner": "Alex Morgan"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "CON-1",
+      "account_id": "ACC-1001",
+      "name": "Priya Raman",
+      "title": "VP Operations",
+      "email": "priya.raman@northwind.example",
+      "phone": "+44 20 7946 0123"
+    },
+    {
+      "id": "CON-2",
+      "account_id": "ACC-1001",
+      "name": "Daniel Ortiz",
+      "title": "IT Director",
+      "email": "daniel.ortiz@northwind.example",
+      "phone": "+44 20 7946 0456"
+    },
+    {
+      "id": "CON-3",
+      "account_id": "ACC-1002",
+      "name": "Jamie Brooks",
+      "title": "Head of Logistics",
+      "email": "jamie.brooks@contoso-freight.example",
+      "phone": "+1 415 555 0142"
+    },
+    {
+      "id": "CON-4",
+      "account_id": "ACC-1003",
+      "name": "Morgan Lee",
+      "title": "Operations Manager",
+      "email": "morgan.lee@fabrikam-retail.example",
+      "phone": "+1 212 555 0177"
+    },
+    {
+      "id": "CON-5",
+      "account_id": "ACC-1003",
+      "name": "Sam Patel",
+      "title": "IT Lead",
+      "email": "sam.patel@fabrikam-retail.example",
+      "phone": "+1 212 555 0188"
+    },
+    {
+      "id": "CON-6",
+      "account_id": "ACC-1002",
+      "name": "Dana Whitfield",
+      "title": "CFO",
+      "email": "dana.whitfield@contoso-freight.example",
+      "phone": "+1 415 555 0199"
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "OPP-2001",
+      "account_id": "ACC-1001",
+      "name": "Northwind - Route Optimizer",
+      "stage": "Discovery",
+      "amount": 118000,
+      "close_date": "2027-06-30",
+      "next_step": "Intro call completed",
+      "owner": "Alex Morgan"
+    },
+    {
+      "id": "OPP-2002",
+      "account_id": "ACC-1002",
+      "name": "Contoso - Route Optimizer",
+      "stage": "Discovery",
+      "amount": 64000,
+      "close_date": "2027-09-30",
+      "next_step": "Schedule discovery call",
+      "owner": "Alex Morgan"
+    },
+    {
+      "id": "OPP-2003",
+      "account_id": "ACC-1003",
+      "name": "Fabrikam - Route Optimizer",
+      "stage": "Discovery",
+      "amount": 42000,
+      "close_date": "2027-12-31",
+      "next_step": "Qualify interest",
+      "owner": "Alex Morgan"
+    }
+  ],
+  "activities": [
+    {
+      "id": "ACT-1",
+      "account_id": "ACC-1001",
+      "kind": "call",
+      "summary": "Pilot wrap-up call (2025)",
+      "date": "2025-11-20"
+    }
+  ],
+  "tasks": []
+}
