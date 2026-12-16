@@ -1,0 +1,29 @@
+[00:00:05] Alex (Rep): Thanks for making time today, Priya and Daniel. Last time we spoke was right after your pilot, so I would love to hear how things have changed since then.
+[00:00:32] Priya (Customer): Sure. Since the pilot our delivery volume has grown by about 40 percent. Our dispatchers are still planning routes by hand in spreadsheets, and it is a real problem.
+[00:01:20] Alex (Rep): How much time does that take them today?
+[00:01:35] Priya (Customer): Roughly two hours per dispatcher every day. We are losing time and we are also missing delivery windows, which is costing us customers.
+[00:03:10] Alex (Rep): That matches what we saw in the pilot. Which part hurts the most, the planning or the changes during the day?
+[00:03:40] Priya (Customer): The changes during the day. A late order comes in and everything has to be redone manually. It is frustrating for the whole team.
+[00:05:15] Daniel (Customer): From the IT side, the spreadsheets are also a risk. Nobody can see who changed what.
+[00:06:30] Alex (Rep): Understood. Can you tell me how you are thinking about the investment for this?
+[00:08:10] Priya (Customer): We have set aside a budget of around $120,000 for this year, but finance wants to see a clear return before we commit.
+[00:09:05] Alex (Rep): That is helpful. Who else is involved in the decision?
+[00:09:25] Priya (Customer): I am the one who signs off on this, together with our CFO, Marcus. Daniel's team has to approve the technical side.
+[00:11:00] Alex (Rep): Great. What does your timeline look like?
+[00:11:20] Priya (Customer): We need to be live before our peak season in September, so we want a decision by end of March.
+[00:14:20] Priya (Customer): To be fair, we are also looking at RouteWise. They showed us a demo last week and their pricing looked lower.
+[00:15:05] Alex (Rep): Thanks for being open about that. What did you like about their demo?
+[00:15:30] Priya (Customer): The interface was clean. But I remember your dashboards being better for reporting.
+[00:17:40] Daniel (Customer): Does your platform integrate with SAP S/4HANA? That was the blocker last time.
+[00:18:10] Alex (Rep): Yes, we have built a certified connector since the pilot. I will send the technical details.
+[00:19:05] Daniel (Customer): Do you support single sign-on with Okta?
+[00:19:30] Alex (Rep): Yes, that is supported.
+[00:21:30] Daniel (Customer): What uptime SLA do you offer?
+[00:21:50] Alex (Rep): We have a monthly SLA, I will include the exact figure in the follow-up.
+[00:23:10] Daniel (Customer): Does the driver app work offline when there is no signal?
+[00:23:40] Alex (Rep): Good question. Let me check with our product team on that.
+[00:25:40] Priya (Customer): RouteWise is cheaper, so we would need a serious discount to go with you. Could you do 30 percent off?
+[00:26:20] Alex (Rep): I think I can get you to 30 percent off, and I will push that through internally.
+[00:27:50] Alex (Rep): I will send over a proposal and a summary by Friday, and let's set up a technical deep-dive with Daniel's team next week.
+[00:28:30] Priya (Customer): Great, please do.
+[00:29:50] Alex (Rep): Thank you both, talk soon.

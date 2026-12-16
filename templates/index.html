@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales Call Intelligence</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2312385f'/%3E%3Ctext x='16' y='23' font-size='20' font-family='Arial' font-weight='bold' text-anchor='middle' fill='white'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo">S</div>
+    <div><div class="brand-name">Sales Call Intelligence</div>
+    <div class="brand-sub">AI agents · CRM over MCP · human approval before any change</div></div>
+  </div>
+  <div class="top-actions">
+    <label class="field-inline">Acting as
+      <select id="role">
+        <option value="analyst">Analyst (read-only)</option>
+        <option value="account_executive" selected>Account executive</option>
+        <option value="manager">Manager</option>
+      </select>
+    </label>
+    <button class="btn ghost" id="openSettings"><span class="dot" id="connDot"></span><span id="connText">Connect Groq</span></button>
+  </div>
+</header>
+
+<div class="layout">
+  <main>
+    <div id="banner" class="banner hidden"></div>
+
+    <section class="card">
+      <div class="card-head"><h2>1 &nbsp;Choose a sales call</h2><span class="muted">Three ready-made calls, or paste your own</span></div>
+      <div class="samples" id="samples"></div>
+      <details class="adv">
+        <summary>View or edit transcript, slides and call details</summary>
+        <div class="grid2">
+          <div><label>Account</label><select id="account"></select></div>
+          <div><label>Call date</label><input type="date" id="calldate"></div>
+        </div>
+        <label>Transcript <span class="muted">· format: [00:14:20] Priya (Customer): text</span></label>
+        <textarea id="transcript" rows="10" spellcheck="false"></textarea>
+        <label>Slides / screenshots shared on the call <span class="muted">· read by a vision model</span></label>
+        <div id="sampleFiles" class="chips"></div>
+        <input type="file" id="files" multiple accept="image/*">
+        <label>Notes about the slides (optional)</label>
+        <input type="text" id="notes" placeholder="e.g. Slide 3 shows their dispatch spreadsheet">
+      </details>
+      <div class="run-row">
+        <button class="btn primary" id="run">Analyse call</button>
+        <span class="muted" id="runHint">Every AI call, CRM (MCP) call and tool call appears live on the right.</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><h2>2 &nbsp;Agent pipeline</h2><span class="muted" id="elapsed"></span></div>
+      <div class="pipeline" id="pipeline"></div>
+    </section>
+
+    <div id="results" class="hidden">
+      <section class="kpis" id="kpis"></section>
+      <section class="card tabs-card">
+        <nav class="tabs" id="tabs">
+          <button data-tab="overview" class="active">Call overview</button>
+          <button data-tab="deal">Deal analysis</button>
+          <button data-tab="email">Follow-up email</button>
+          <button data-tab="crm">CRM update</button>
+          <button data-tab="audit">Audit log</button>
+        </nav>
+        <div class="tabpane" id="tab-overview"></div>
+        <div class="tabpane hidden" id="tab-deal"></div>
+        <div class="tabpane hidden" id="tab-email"></div>
+        <div class="tabpane hidden" id="tab-crm"></div>
+        <div class="tabpane hidden" id="tab-audit"></div>
+      </section>
+    </div>
+  </main>
+
+  <aside class="feed-wrap">
+    <div class="feed-head">
+      <div><h2>Live activity</h2><div class="muted" id="feedCount">Waiting for a run</div></div>
+      <div class="filters" id="filters">
+        <button data-f="all" class="active">All</button><button data-f="llm">AI</button><button data-f="mcp">MCP</button>
+        <button data-f="tool">Tools</button><button data-f="rag">Search</button><button data-f="guard">Guardrails</button>
+      </div>
+    </div>
+    <div class="feed" id="feed"><div class="empty">No activity yet.<br>Pick a call and press <b>Analyse call</b>.</div></div>
+  </aside>
+</div>
+
+<div class="modal hidden" id="modal">
+  <div class="modal-box">
+    <h2>Connect Groq</h2>
+    <p class="muted">The agents use the free <b>openai/gpt-oss</b> models on Groq. Create a free key at
+      <b>console.groq.com/keys</b> (no credit card). The key is kept in this server's memory only and is masked in all logs.</p>
+    <label>Groq API key</label>
+    <input type="password" id="apiKey" placeholder="gsk_..." autocomplete="off">
+    <label>Model</label>
+    <select id="modelSel"></select>
+    <p class="muted small" id="visionNote"></p>
+    <div id="testResult" class="test-result"></div>
+    <div class="modal-actions">
+      <button class="btn ghost" id="closeSettings">Close</button>
+      <button class="btn ghost" id="testConn">Save &amp; test connection</button>
+    </div>
+  </div>
+</div>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
